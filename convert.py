@@ -16,7 +16,8 @@ if not os.path.isfile(arquivo_txt):
 nome_base, _ = os.path.splitext(arquivo_txt)
 arquivo_pdf = nome_base + ".pdf"
 
-fonte_ttf = "DejaVuSansMono.ttf"
+pasta_script = os.path.dirname(os.path.abspath(__file__))
+fonte_ttf = os.path.join(pasta_script, "DejaVuSansMono.ttf")
 
 if not os.path.isfile(fonte_ttf):
     print(f"Erro: fonte não encontrada: {fonte_ttf}")
