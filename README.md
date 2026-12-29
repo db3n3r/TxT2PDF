@@ -54,13 +54,7 @@ Para preservar melhor o formato de listas, logs e saídas de terminal, o script 
 DejaVuSansMono.ttf
 ```
 
-Você pode baixar a fonte no projeto oficial DejaVu Fonts:
-
-```text
-https://dejavu-fonts.github.io/
-```
-
-Após baixar, coloque o arquivo `DejaVuSansMono.ttf` na mesma pasta do script.
+Ela já vem neste repositório, na mesma pasta do `convert.py`. Não é preciso baixar nada à parte.
 
 Estrutura esperada:
 
